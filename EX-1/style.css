@@ -1,0 +1,38 @@
+body {
+  background: grey;
+  font-family: sans-serif;
+}
+.container {
+  margin-left: 100px;
+  margin-right: 100px;
+  display: flexbox;
+  padding-bottom: 20px;
+  padding-top: 20px;
+}
+.box {
+  padding: 20px;
+  border-radius: 10px;
+  background-color: hsl(0, 0%, 100%);
+  margin-bottom: 30px;
+}
+
+.button {
+  border-style: hidden;
+  border-radius: 30px;
+  padding: 10px;
+  cursor: pointer;
+}
+.button:hover {
+  text-decoration: underline;
+}
+#button1 {
+  background-color: mediumseagreen;
+  color: aliceblue;
+}
+#button2 {
+  background-color: rgb(235, 172, 12);
+}
+#button3 {
+  background-color: hsl(313, 70%, 36%);
+  color: aliceblue;
+}
